@@ -1,1 +1,1 @@
-# blog
+# sqlmdx.net
